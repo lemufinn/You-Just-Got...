@@ -6,7 +6,7 @@ RICKROLLED in ASCII
 
 ## How to Use
 
-You can send the link to someone, as is ([youjustgot.com](https://youjustgot.com)) or by adding a name at the end like [youjustgot.com/?from=juxtopposed](https://youjustgot.com/?from=juxtopposed). This will generate a preview image making it seem like you're sending a gift.
+You can send the link to someone, as is ([lemufinn.mufly.fyi/You-Just-Got...](https://lemufinn.mufly.fyi/You-Just-Got...)) or by adding a name at the end like [/You-Just-Got.../?from=lemufinn](https://lemufinn.mufly.fyi/You-Just-Got.../?from=lemufinn). This will generate a preview image making it seem like you're sending a gift.
 
 The preview image will either be a default one (no name) or one with a name so it's more impactful, like this:
 
