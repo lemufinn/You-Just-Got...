@@ -7,7 +7,6 @@
     <meta name="description" content="You just got something cool.">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 76 76'><rect width='76' height='76' rx='10' fill='white' fill-opacity='0.01'/></svg>">
     <meta http-equiv="refresh" content="0; url=https://www.youtube.com/watch?v=dQw4w9WgXcQ">
-    <title>RICKROLLED</title>
     <style>
         body {
             margin: 0;
@@ -26,13 +25,20 @@
             text-decoration: underline;
         }
     </style>
-    <script>
-        window.location.replace("https://www.youtube.com/watch?v=dQw4w9WgXcQ");
-    </script>
 </head>
 
 <body>
     <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">click here</a>
+
+    <script>
+        function goToVideo() {
+            window.location.replace("https://www.youtube.com/watch?v=dQw4w9WgXcQ");
+        }
+
+        goToVideo();
+        window.addEventListener("DOMContentLoaded", goToVideo);
+        window.addEventListener("pageshow", goToVideo);
+    </script>
 </body>
 
 </html>
